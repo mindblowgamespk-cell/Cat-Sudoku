@@ -373,7 +373,7 @@
     <p class="eyebrow">Privacy Policy</p>
     <h1>How Cat Sudoku: Brain Logic Puzzles handles your data</h1>
     <p class="dek">Cat Sudoku: Brain Logic Puzzles is a cat-placement puzzle game published by MindBlow Games. This page explains, in plain language, exactly what the app does and doesn't do with your information.</p>
-    <p class="meta-line">Last updated July 14, 2026 &nbsp;·&nbsp; Applies to the Cat Sudoku: Brain Logic Puzzles Android app and any future iOS release</p>
+    <p class="meta-line">Last updated July 15, 2026 &nbsp;·&nbsp; Applies to the Cat Sudoku: Brain Logic Puzzles Android app and any future iOS release</p>
 
     <section id="scope">
       <h2><span class="num">01</span>Scope</h2>
@@ -406,8 +406,8 @@
             </tr>
             <tr>
               <td>App interactions &amp; diagnostics</td>
-              <td>Aggregate analytics (e.g. Firebase Analytics or similar) once integrated, to understand feature usage and crashes</td>
-              <td><span class="status future">Planned</span></td>
+              <td>Aggregate gameplay analytics (level progress, in-game actions, ad interactions, device/session info) collected by GameAnalytics</td>
+              <td><span class="status now">Collected today</span></td>
             </tr>
             <tr>
               <td>Precise location, contacts, photos, microphone</td>
@@ -446,8 +446,14 @@
         <li>Ad interaction data — which ads were shown, tapped, or completed</li>
       </ul>
       <p>This collection is performed by AdMob's own SDK under Google's privacy policy, not by code we operate ourselves. See Section 5 for your controls over the advertising ID.</p>
-      <h3>Collected by other third-party SDKs (planned)</h3>
-      <p>We may add analytics in the future (for example, Firebase Analytics), which would independently collect coarse app-usage data — which screens or features are used and how often — and crash/diagnostic reports. We'll keep the table in Section 2 and our Play Console Data Safety form updated as soon as any such SDK ships.</p>
+      <h3>Collected by GameAnalytics</h3>
+      <p>The App uses GameAnalytics, a third-party game analytics SDK, to help us understand how the App is played. GameAnalytics' own SDK independently collects:</p>
+      <ul>
+        <li>Gameplay events — which level you're on, whether you complete or fail it, and your in-game score</li>
+        <li>In-game actions — use of hints, the reveal-a-cat power-up, and interactions with ads (which ad type, where in the App it was shown, and whether it completed)</li>
+        <li>Device and session information — device model, OS version, and general session/technical diagnostics, similar to what AdMob already collects</li>
+      </ul>
+      <p>This collection is performed by GameAnalytics' own SDK under its own privacy policy, not by code we operate ourselves. GameAnalytics does not receive your name, email, or other information that identifies you personally. See GameAnalytics' <a href="https://www.gameanalytics.com/trust/privacy-notice" target="_blank" rel="noopener">Privacy Notice for Game Developers</a> for details on how it processes this data.</p>
     </section>
 
     <section id="use">
@@ -455,7 +461,7 @@
       <ul>
         <li><strong>To run the game</strong> — restoring your saved level, puzzle state, and settings when you reopen the App.</li>
         <li><strong>To show and measure ads</strong> — selecting and reporting on ads through Google AdMob.</li>
-        <li><strong>To understand and improve the App</strong> (once analytics is enabled) — seeing which levels or features are popular, and finding crashes to fix.</li>
+        <li><strong>To understand and improve the App</strong> — seeing which levels or features are popular, and finding crashes to fix, using data collected by GameAnalytics.</li>
       </ul>
       <p>We do not sell your information, and we do not use it for anything beyond operating, measuring, and improving Cat Sudoku: Brain Logic Puzzles.</p>
     </section>
@@ -472,7 +478,7 @@
 
     <section id="sharing">
       <h2><span class="num">06</span>Sharing &amp; third parties</h2>
-      <p>We don't share information with third parties for their own independent marketing purposes. The only sharing that happens is with the service providers named above (Google AdMob for advertising, and, if enabled in the future, an analytics platform), strictly so they can perform the function we've engaged them for — showing/measuring ads or reporting usage analytics. Those providers process data under their own privacy policies; for Google's services, that's Google's <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Privacy Policy</a> and its <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses information from sites or apps that use our services</a> disclosure.</p>
+      <p>We don't share information with third parties for their own independent marketing purposes. The only sharing that happens is with the service providers named above (Google AdMob for advertising, and GameAnalytics for gameplay analytics), strictly so they can perform the function we've engaged them for — showing/measuring ads or reporting usage analytics. Those providers process data under their own privacy policies; for Google's services, that's Google's <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Privacy Policy</a> and its <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses information from sites or apps that use our services</a> disclosure, and for GameAnalytics, its <a href="https://www.gameanalytics.com/trust/privacy-notice" target="_blank" rel="noopener">Privacy Notice for Game Developers</a>.</p>
       <p>We may also disclose information if required by law, or to protect the rights, safety, or property of MindBlow Games, our players, or the public.</p>
     </section>
 
